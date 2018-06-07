@@ -9,3 +9,10 @@ Here are some notes about project stack:
 
 * Templates: Thymeleaf
 * Migrations: MyBatis
+
+***
+
+Requared (add to classpath):
+* materialize.css
+* materialize.min.js
+* jquery-2.1.1.min.js
